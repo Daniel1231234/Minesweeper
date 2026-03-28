@@ -1,64 +1,116 @@
 body {
-    background-color: #2c061f;
-    color: #e1d89f;
-    text-align: center;
+  background-color: #2c061f;
+  color: #e1d89f;
+  text-align: center;
+  font-family: sans-serif;
 }
 
-table {
-    position: relative;
-    display: flex;
-    flex-wrap: wrap;
-    filter: blur();
+h1 {
+  margin-bottom: 12px;
 }
 
-tbody {
-    margin: 0 auto;
-    margin-top: 30px;
+/* ── Level buttons ─────────────────────────────────────────────────────────── */
+
+.level-btns {
+  margin-bottom: 16px;
 }
-
-.cell {
-    position: relative;
-    height: 30px;
-    width: 30px;
-    border: none;
-    border-radius: 15%;
-    background-color: #e1d89f;
-    cursor: pointer;
-}
-
-
-.timer {
-    position: relative;
-    padding: 5px;
-    font-size: 20px;
-    font-family: "Courier New", Courier, monospace;
-    font-weight: bolder;
-}
-
-
-
-.shown {
-    background: #93a292;
-    color: #2c061f;
-}
-
-
 
 .btn {
-    padding: 5px;
-    border-radius: 5px;
-    background-color: #d89216;
-    width: 80px;
-    cursor: pointer;
-    margin-left: 15px;
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  background-color: #d89216;
+  color: #2c061f;
+  font-weight: bold;
+  width: 80px;
+  cursor: pointer;
+  margin: 0 6px;
 }
 
 .btn:hover {
-    background-color: #e1d89f;
-    color: #2c061f;
+  background-color: #e1d89f;
 }
 
+/* ── Game info bar ─────────────────────────────────────────────────────────── */
+
+.game-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.timer {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  min-width: 110px;
+  text-align: left;
+}
+
+.btn-play-again {
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.lives {
+  min-width: 70px;
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-align: left;
+}
+
+/* ── Board ─────────────────────────────────────────────────────────────────── */
+
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.cell {
+  height: 32px;
+  width: 32px;
+  border: 1px solid #2c061f;
+  border-radius: 15%;
+  text-align: center;
+  line-height: 32px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+}
+
+.hidden {
+  background-color: #e1d89f;
+}
+
+.hidden:hover {
+  background-color: #f0e8b8;
+}
+
+.shown {
+  background-color: #93a292;
+  color: #2c061f;
+  cursor: default;
+}
+
+/* ── Number colours (classic Minesweeper palette) ─────────────────────────── */
+
+[data-num="1"] { color: #1565c0; }
+[data-num="2"] { color: #2e7d32; }
+[data-num="3"] { color: #c62828; }
+[data-num="4"] { color: #6a1b9a; }
+[data-num="5"] { color: #bf360c; }
+[data-num="6"] { color: #006064; }
+[data-num="7"] { color: #212121; }
+[data-num="8"] { color: #546e7a; }
+
+/* ── Footer ────────────────────────────────────────────────────────────────── */
+
 footer {
-    position: relative;
-    margin-top: 10%;
+  margin-top: 40px;
 }
